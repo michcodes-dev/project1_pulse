@@ -1,0 +1,365 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    padding: 0;
+    margin: 0;
+    background-color: #eafaf1;
+}
+
+header{
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 15px;
+}
+
+.logo{
+    color: #1fe374;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 18px;
+}
+
+.navlinks{
+    display: flex;
+    justify-content: space-between;
+    gap: 45px;
+    padding: 45px;
+    padding-bottom: 0;
+}
+
+header ul{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 20px;
+    font-weight: bolder;
+    list-style: none;
+}
+
+header li a{
+    text-decoration: none;
+    color: #00ad6a;
+}
+
+nav button{
+    padding: 10px 20px;
+    border: 2px solid #00ad6a;
+    background: transparent;
+    color: #00ad6a;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.navlinks :hover{
+    color: black;
+}
+
+.herosec{
+    text-align: center;
+    margin-top: 30px;
+}
+
+.hero h1{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 65px;
+    font-weight: bolder;
+    line-height: 1.1;
+    padding-bottom: 25px;
+}
+
+.hero p{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-size: 18px;
+    padding-bottom: 100px;
+}
+
+.Pricing{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.starter-plan{
+    width: 330px;
+    padding: 20px;
+}
+
+.starter-plan h3{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 20px;
+    font-weight: bolder;
+    color: #00ad6a;
+}
+
+.starter-plan ul{
+    padding: 20px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-size: 15px;
+    line-height: 1.5;
+    color: gray;
+}
+
+.starter-plan p{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    color: grey;
+    font-size: 16px;
+}
+
+.starter-plan a{
+    color: black;
+}
+
+.business-plan{
+    width: 380px;
+    padding: 8px;
+    background-color: white;
+    border: #00ad6a 1px solid;
+    border-radius: 8px;
+    text-align: center;
+}
+
+.recommended{
+    background-color: #00ad6a;
+    padding: 8px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-weight: bolder;
+    font-size: 13px;
+    border-radius: 5px;
+    color: white;
+}
+
+.business-plan h2{
+    margin-top: 35px;
+    color: #00ad6a;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 50px;
+    font-weight: bolder;
+    line-height: 50px;
+    padding-bottom: 10px;
+}
+
+.business-plan p{
+    color: grey;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 23px;
+    padding-bottom: 20px;
+}
+
+.business-plan button{
+    background-color: #1fe374;
+    color: black;
+    border: none;
+    padding: 10px 30px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 24px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.business-plan h5{
+    padding-top: 40px;
+    color: gray;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 16px;
+}
+
+.business-plan ul{
+    text-align: left;
+    padding: 0PX 20px 20px 50px;
+}
+
+.business-plan li{
+    padding: 8px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-size: 15px;
+    line-height: 1.3;
+    color: gray;
+}
+
+.premium-plan{
+    width: 400px;
+    padding: 0px;
+    background-color: white;
+    border: #636665 1px solid;
+    text-align: center;
+}
+
+.premium-plan .top{
+    background-color: #d6dae5;
+    padding: 20px;
+    color: gray;
+    border: 1px #eafaf1 solid;
+    line-height: 1;
+}
+
+.premium-plan h3{
+    margin-top: 35px;
+    color: #00ad6a;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 35px;
+    font-weight: lighter;
+    line-height: 40px;
+}
+
+.premium-plan p{
+    color: grey;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 26px;
+    font-weight: lighter;
+    padding-bottom: 30px;
+}
+
+.premium-plan button{
+    background-color: #1fe374;
+    color: black;
+    border: none;
+    padding: 10px 30px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 24px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.premium-plan h5{
+    padding-top: 30px;
+    color: gray;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 16px;
+}
+
+.premium-plan ul{
+    text-align: left;
+    padding: 0PX 20px 20px 50px;
+}
+
+.premium-plan li{
+    padding: 8px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-weight: lighter;
+    font-size: 15px;
+    line-height: 1.3;
+    color: gray;
+}
+
+.testimonies{
+    text-align: center;
+    padding-top: 100px;
+    padding-bottom: 100px;
+}
+
+.testimonies h3{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 40px;
+    padding-bottom: 10px;
+
+}
+
+.testimonies p{
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-weight: lighter;
+    font-size: 27px;
+    padding-bottom: 30px;
+    line-height: 1.3;
+}
+
+.testimonies h5{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 20px;
+    color: #00ad6a;
+}
+
+.faq{
+    background-color: white;
+    padding: 20px;
+}
+
+.faq h2{
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-size: 50px;
+    font-weight: bolder;
+    margin-bottom: 30px;
+}
+
+.faq-container{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    flex-wrap: wrap;
+    gap: 50px;
+}
+
+.faq-item{
+    max-width: 1200px;
+}
+
+.faq-item h3{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-size: 25px;
+    margin-bottom: 20px;
+}
+
+.faq-item p{
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-size: 20px;
+    color: gray;
+}
+
+footer{
+    background-color: #05122b;
+    padding: 80px 120px;
+}
+
+.footer-container{
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+.footer-left{
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.logo1{
+    color: #00d977;
+    font-size: 60px;
+}
+
+.footer-btn{
+    background-color: #00d977;
+    border: none;
+    padding: 15px 30px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.copyright{
+    color: #999;
+    font-size: 12px;
+}
+
+.footer-links{
+    display: flex;
+    gap: 80px;
+}
+
+.footer-column{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.footer-column h3{
+    color: white;
+    margin-bottom: 10px;
+}
+
+.footer-column a{
+    text-decoration: none;
+    color: #00d977;
+}
+
+.footer-column a:hover{
+    color: white;
+}
